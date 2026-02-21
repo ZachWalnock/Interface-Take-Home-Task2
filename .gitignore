@@ -1,0 +1,8 @@
+.env
+**/.venv/
+__pycache__/
+*.pyc
+artifacts/*
+interfacetakehome-019fa2b1d46e.json
+**/.next/
+**/node_modules/
